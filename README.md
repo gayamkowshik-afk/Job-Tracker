@@ -1,6 +1,11 @@
 # Job Application Tracker
 
-A Kanban board for job hunting, with AI help and a stats dashboard. It has no backend: data stays in your browser.
+A Kanban board for job hunting, with AI help and a stats dashboard. It has no backend: data is stored in your browser.
+
+## 🚀 Live Demo
+**[Open Job Application Tracker](https://gayamkowshik-afk.github.io/Job-Tracker/)**
+
+[![Deploy to GitHub Pages](https://github.com/gayamkowshik-afk/Job-Tracker/actions/workflows/deploy.yml/badge.svg)](https://github.com/gayamkowshik-afk/Job-Tracker/actions/workflows/deploy.yml)
 
 ## Features
 - **Board:** Wishlist, Applied, Interview, Offer, Rejected, with drag and drop (mouse, touch, keyboard)
@@ -16,28 +21,24 @@ A Kanban board for job hunting, with AI help and a stats dashboard. It has no ba
 Needs Node.js 20 or newer.
 
 ```bash
+git clone https://github.com/gayamkowshik-afk/Job-Tracker.git
+cd Job-Tracker
 npm install
 npm run dev      # http://localhost:5173
 npm test
 npm run build
 ```
 
-## Deploy to GitHub Pages
-1. Create a new repository on GitHub.
-2. Push this folder to its `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "Job Application Tracker"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-   git push -u origin main
-   ```
-3. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-4. Open the **Actions** tab. Run **Deploy to GitHub Pages** (or re-run it if the first run failed before step 3).
-5. Your site is at `https://YOUR_USERNAME.github.io/YOUR_REPO/`.
+## Deployment
+This project is deployed with GitHub Actions to https://gayamkowshik-afk.github.io/Job-Tracker/
 
-Vercel or Netlify also work: import the repo, build command `npm run build`, output folder `dist`.
+Each push to `main` runs the tests, builds the app and, if both succeed, publishes it.
+
+To deploy your own copy:
+1. Fork this repository.
+2. Open **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. Open the **Actions** tab, enable workflows and run **Deploy to GitHub Pages**.
+4. Your site will be at `https://YOUR_USERNAME.github.io/Job-Tracker/`.
 
 ## AI setup
 Open **Settings** in the app, choose a provider, paste your API key and your resume.
